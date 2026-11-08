@@ -13,6 +13,7 @@ CLAUDE.md
 .config/gdb
 .config/gdu
 .config/gitui
+.config/helix/languages.toml
 .config/hypr
 .config/joplin
 .config/joshuto
