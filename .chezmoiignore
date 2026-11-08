@@ -33,5 +33,5 @@ CLAUDE.md
 .pdbrc
 .pdbrc.py
 .sqliterc
-.chezmoiscripts
+.chezmoiscripts/**
 {{- end }}
