@@ -5,3 +5,32 @@ Archiv
 {{- end }}
 README.md
 CLAUDE.md
+{{- if eq (get . "profil") "kathrin" }}
+{{- /* Kathrin: nur Terminal-Teile (fish, helix, starship, atuin, zellij, tmux) */}}
+.config/aerc
+.config/alacritty
+.config/fontconfig
+.config/gdb
+.config/gdu
+.config/gitui
+.config/hypr
+.config/joplin
+.config/joshuto
+.config/kitty
+.config/lazygit
+.config/nvim
+.config/plasma-localerc
+.config/slumber
+.config/wezterm
+.config/yazi
+.config/zed
+.local
+.var
+.bashrc
+.zshrc
+.gitconfig
+.pdbrc
+.pdbrc.py
+.sqliterc
+.chezmoiscripts
+{{- end }}
