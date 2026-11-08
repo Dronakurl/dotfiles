@@ -14,6 +14,7 @@ auto-format = true
 true-color = true
 color-modes = true
 idle-timeout = 150
+text-width = 100
 # crompletion-timeout = 100
 # end-of-line-diagnostics = "error"
 # This is needed for OSC52 and cutting and pasting in zellij
@@ -80,7 +81,7 @@ newline = "⏎"
 tabpad = "·"  # Tabs will look like "→···" (depending on tab width)
 
 [keys.normal.space]
-"M" = ":set-diff-base master"
+{{ if get . "specialHelix" }}"M" = ":set-diff-base master"{{ end }}
 "B" = ":sh git blame -L %{cursor_line},%{cursor_line} %{buffer_name}"
 "m" = ":buffer-close"
 " " = "file_picker_in_current_buffer_directory"
