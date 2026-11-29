@@ -97,6 +97,10 @@ vim.diagnostic.config({
 
 vim.g.lazyvim_python_lsp = "basedpyright"
 vim.g.lazyvim_python_ruff = "ruff"
+-- Use blink.cmp as the completion engine
+vim.g.lazyvim_cmp = "blink.cmp"
+-- Enable AI completion in blink.cmp
+vim.g.ai_cmp = true
 vim.cmd("set conceallevel=0")
 vim.opt_global.diffopt = "vertical"
 
