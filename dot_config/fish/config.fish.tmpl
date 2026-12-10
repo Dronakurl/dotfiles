@@ -6,7 +6,7 @@ chezmoi:template:missing-key=invalid
 # Disable greeting
 set -g fish_greeting
 
-set -gx PYTHONPYCACHEPREFIX /tmp/pycache
+set -gx PYTHONPYCACHEPREFIX /var/tmp/pycache
 set -gx TEXMFHOME $HOME/.local/share/texmf
 set -gx EDITOR {{ .editor | default "vim" }}
 set -gx VISUAL {{ .editor | default "vim" }}
@@ -216,3 +216,6 @@ bind -M insert \cf accept-autosuggestion
 
 {{ if not $k }}# kilo
 fish_add_path /home/konrad/.kilo/bin{{ end }}
+
+# Added by Antigravity CLI installer
+set -gx PATH "/home/sebi/.local/bin" $PATH

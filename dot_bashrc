@@ -131,3 +131,10 @@ if [[ $- == *i* ]]; then
 fi
 
 # export PATH=$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.local/share/bob/nvim-bin:$PATH
+export TESSDATA_PREFIX="$HOME/.local/share/tessdata"
+
+# Added by Antigravity CLI installer
+export PATH="/home/sebi/.local/bin:$PATH"
+
+# Gemeinsame Python-Venv (siehe ~/server/server-config/UMZUG.md)
+[ -d "$HOME/.venvs/server/bin" ] && export PATH="$HOME/.venvs/server/bin:$PATH"
