@@ -5,6 +5,8 @@ Archiv
 {{- end }}
 README.md
 CLAUDE.md
+# lokal, enthält Konto-Namen – nicht im öffentlichen Repo
+.config/aerc/binds-accounts.conf
 {{- if eq (get . "profil") "kathrin" }}
 {{- /* Kathrin: nur Terminal-Teile (fish, helix, starship, atuin, zellij, tmux) */}}
 .config/aerc
