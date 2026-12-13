@@ -49,6 +49,7 @@ args = ["--ignore", "E501"]
 name = "toml"
 auto-format = true
 language-servers = ["taplo"]
+file-types = ["toml", { glob = "*.toml.tmpl" }]
 formatter = { command = "taplo", args = ["fmt", "-"] }
 
 [[language]]
